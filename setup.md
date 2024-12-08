@@ -1,0 +1,3 @@
+install
+purchase
+basicUsage
